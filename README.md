@@ -4,12 +4,14 @@ Aplicación móvil en **React Native administrada por Expo** y Back-End con **Ar
 
 ---
 
-## Integrantes del Grupo
+## Integrantes del Grupo (Colaboradores)
 
-- **Jean Casa**
-- **Gabriel Toro**
-- **Ramses Riofrio**
-- **Jose Saltos**
+| Nombre | Usuario GitHub | Correo Institucional |
+| :--- | :--- | :--- |
+| **Gabriel Toro** | [gaboToro](https://github.com/gaboToro) | egtoro@uce.edu.ec |
+| **Jose Saltos** | [Stoic-path](https://github.com/Stoic-path) | jasaltosv@uce.edu.ec |
+| **Ramsés Riofrio** | [RamCupido](https://github.com/RamCupido) | arriofrio@uce.edu.ec |
+| **Jean Casa** | [Jccasav14](https://github.com/Jccasav14) | jccasav@uce.edu.ec |
 
 ---
 
